@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Bom Burguer - Pouso Alegre</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap');
+        body { font-family: 'Roboto', sans-serif; }
+        h1, h2, h3 { font-family: 'Oswald', sans-serif; text-transform: uppercase; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover; background-position: center;
+        }
+        .btn-insta { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+    </style>
+</head>
+<body class="bg-zinc-900 text-white">
+
+    <header class="hero-bg py-20 px-6 text-center shadow-2xl">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-6xl md:text-8xl font-bold mb-2 tracking-tighter italic text-orange-500">BIG BOM BURGUER</h1>
+            <p class="text-xl md:text-2xl text-gray-200 mb-8 font-light italic">"O sabor que explode no paladar"</p>
+            
+            <div class="flex flex-col gap-4 justify-center items-center">
+                <a href="https://wa.me/5535992334175" class="w-full max-w-sm bg-green-600 hover:bg-green-700 text-white py-4 rounded-xl font-bold flex items-center justify-center gap-3 transition transform hover:scale-105 shadow-lg">
+                    <i class="fab fa-whatsapp text-2xl"></i> PEDIR PELO WHATSAPP
+                </a>
+                <a href="https://www.instagram.com/bbb_bigbomburguer" target="_blank" class="w-full max-w-sm btn-insta text-white py-4 rounded-xl font-bold flex items-center justify-center gap-3 transition transform hover:scale-105 shadow-lg text-lg">
+                    <i class="fab fa-instagram text-2xl"></i> @bbb_bigbomburguer
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-orange-600 py-4 px-6 text-center font-bold uppercase tracking-widest text-sm overflow-hidden whitespace-nowrap">
+        Hamburgueria Gourmet • Delivery • Pousada dos Campos • (35) 99233-4175
+    </section>
+
+    <section class="py-16 px-6 bg-zinc-800">
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-4xl font-bold mb-6 italic border-l-8 border-orange-500 pl-4">ONDE ESTAMOS</h2>
+                <div class="space-y-6 text-gray-300">
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-map-marker-alt text-2xl text-orange-500"></i>
+                        <p>R. Pedro Caldas Rebello, 580 - Pousada dos Campos<br>Pouso Alegre - MG, 37553-588</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-clock text-2xl text-orange-500"></i>
+                        <p>Aberto até as 00:00</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-phone-alt text-2xl text-orange-500"></i>
+                        <a href="tel:035992334175" class="hover:text-orange-500 transition">(35) 99233-4175</a>
+                    </div>
+                </div>
+                <div class="mt-10">
+                    <a href="https://www.google.com/maps/dir//R.+Pedro+Caldas+Rebello,+580+-+Pousada+dos+Campos,+Pouso+Alegre+-+MG" class="inline-block bg-white text-black px-8 py-4 rounded-lg font-bold hover:bg-gray-200 transition uppercase tracking-tighter">
+                        Traçar Rota no Mapa
+                    </a>
+                </div>
+            </div>
+            
+            <div class="bg-zinc-700 p-8 rounded-3xl border border-zinc-600 shadow-xl">
+                <h2 class="text-3xl font-bold mb-4 italic text-orange-500">NOSSO DIFERENCIAL</h2>
+                <p class="text-gray-200 leading-relaxed mb-6">
+                    Hambúrguer gourmet artesanal feito com carnes selecionadas e ingredientes frescos. Sabor intenso que explode a cada mordida!
+                </p>
+                <div class="flex flex-wrap gap-4 uppercase text-xs font-bold">
+                    <span class="bg-zinc-900 px-3 py-1 rounded-full border border-orange-500 text-orange-500">Artesanal</span>
+                    <span class="bg-zinc-900 px-3 py-1 rounded-full border border-orange-500 text-orange-500">Gourmet</span>
+                    <span class="bg-zinc-900 px-3 py-1 rounded-full border border-orange-500 text-orange-500">Delivery</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-black text-center border-t border-zinc-800">
+        <p class="text-orange-500 font-bold text-xl mb-4 italic tracking-widest leading-none">BIG BOM BURGUER</p>
+        <p class="text-gray-500 text-xs px-6">R. Pedro Caldas Rebello, 580 - Pousada dos Campos - Pouso Alegre/MG</p>
+        <div class="mt-8 text-zinc-600 text-[10px] uppercase tracking-widest">
+            © 2026 Desenvolvido com Gemini AI
+        </div>
+    </footer>
+
+</body>
+</html>
